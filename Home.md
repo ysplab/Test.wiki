@@ -1,2 +1,2 @@
 Welcome to the Test wiki!
-wow
+wow2
